@@ -8,7 +8,7 @@
  contents 
 * **Related parts of our lab**  
  contents  
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  contents   
 
 ### OS kernel and file system
@@ -16,5 +16,5 @@
  contents 
 * **Related parts of our lab**  
  contents  
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  contents    
