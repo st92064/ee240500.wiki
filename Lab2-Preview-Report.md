@@ -1,9 +1,9 @@
 # Lab2 Preview Report 
 ### Topics
-* Introduce Ubuntu, a Linux OS 
-* Introduce GCC toolchain 
+* Booting process of an embedded system board 
+* OS kernel and file system
 
-### Introduce Ubuntu, a Linux OS
+### Booting process of an embedded system board
 * **Introduction**  
  contents 
 * **Related parts of our lab**  
@@ -11,7 +11,7 @@
 * **Questions about the topic or our lab**
  contents   
 
-### Introduce GCC toolchain
+### OS kernel and file system
 * **Introduction**  
  contents 
 * **Related parts of our lab**  
