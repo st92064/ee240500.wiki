@@ -14,17 +14,17 @@
 * **Related parts of our lab**  
  在本次實驗中，我們將會安裝ARM上的GCC，也就是the cross compiler for ARM，它也將會被用來編譯許多程式，kernel、application、libraries等。
   
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  Why do we compile the cross compiler for ARM by ourselves?   
 
 ### CMake
 * **Introduction**  
  CMake為「cross platform make」的縮寫，是開源跨平台的自動化建置系統。CMake並不直接建構出最終的軟體，而是依照平台、編譯器產生標準的建構檔（如 Unix Makefile 或 Microsoft Visual Studio 的 projects/workspaces），然後再依一般的建置方式使用。
 
-總言之，CMake是個開源且跨平台的編譯及測試程式。
+ 總言之，CMake是個開源且跨平台的編譯及測試程式。
  
 * **Related parts of our lab**  
  In lab3,we use CMake to set auto cross-compile for OpenCV,and then Cross-compile an OpenCV.  
 
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  Can we also use CMake in Windows?    
