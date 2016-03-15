@@ -5,28 +5,22 @@
 
 ### Accelerometers
 * **Introduction**  
- NFS，Network file systems的縮寫，最常使用在Unix系統上的分散式file system，旨在想讓不同的機器、不同的作業系統可以彼此分享個別的檔案，是由Sun這間公司所發展出來的。而在其他平台如Microsoft，我們常用SMB，也是一種網路檔案共用通訊協定，亦或是MAC上的AFP等。
+ 加速度計，顧名思義是用來測量加速度的器具，不過值得一提的是，他所測定的加速度不是一般人認知單純的速度變化量，而是所謂的"無重力"加速度。
 
- 而在分享檔案的這項服務上，概念就是透過網路連接，利用NFS的伺服器將遠端伺服器中的檔案直接掛載到自己的PC中，只要將權限調整好，就可以照平常一樣在本機中下指令進資料夾開檔案，非常方便。
-
- 不過在使用這項服務的過程中，相信絕對是會用到大量的檔案存取及程式使用，在用到不同的功能時意味著會用許多port number傳輸資料，此時就需要遠端程序呼叫(RPC)的功能來幫忙。
+而在結構上來講，其內部簡單說就是有彈簧阻尼等裝置，藉由Feedback的概念再從中測量其加速度，現今的加速度計通常做成微小的機電系統(MEMS)，用於各種工程及電器用品，比方Wii、手機等，更多的還有被應用在地震研究上。
  
 * **Related parts of our lab**  
- 在本次實驗中，我們將會安裝NFS的伺服器，連接PC及Nitrogen6X，學習建立掛載點將主機裡的檔案路徑掛載進板子裡。結束以上動作後先進行簡單的helloworld的程式運行，再將NFS掛載的檔案路徑當作板子的rfs使用並boot Nitrogen6X。
+ 在本次實驗中，我們將會使用Freescale的FRDM-KL25Z，一塊承載著3軸動作感應器、觸碰感測器，及RGB LED燈的板子，進行一些動態的移動動作，並接收其上的資料顯示於主機中，當然在啟用這塊板子的過程也會再次學習cross-compile等。 
   
 * **Questions about the topic or our lab**  
- Are there any other network file systems used on Unix?  
+ Why do we boot the FRDM-KL25Z both on Windows and Ubuntu? 
 
 ### Web framework like ruby on rails, django, etc.
 * **Introduction**  
- NFS，Network file systems的縮寫，最常使用在Unix系統上的分散式file system，旨在想讓不同的機器、不同的作業系統可以彼此分享個別的檔案，是由Sun這間公司所發展出來的。而在其他平台如Microsoft，我們常用SMB，也是一種網路檔案共用通訊協定，亦或是MAC上的AFP等。
-
- 而在分享檔案的這項服務上，概念就是透過網路連接，利用NFS的伺服器將遠端伺服器中的檔案直接掛載到自己的PC中，只要將權限調整好，就可以照平常一樣在本機中下指令進資料夾開檔案，非常方便。
-
- 不過在使用這項服務的過程中，相信絕對是會用到大量的檔案存取及程式使用，在用到不同的功能時意味著會用許多port number傳輸資料，此時就需要遠端程序呼叫(RPC)的功能來幫忙。
+ Web framework是一種電腦軟體框架，可以支援網站相關的開發。根本上來說，Web framework是一系列文件的集合，一種開源的網路應用程式框架，旨在讓使用者可以不必為了需要的功能親自撰寫密密麻麻的程式，藉由與其他開源軟體的互通性，組合出所需的方案。可能是不同種類的程式語言，在使用各式Web framework的同時，也學習其他開發者的邏輯及撰寫方法。 
  
 * **Related parts of our lab**  
- 在本次實驗中，我們將會安裝NFS的伺服器，連接PC及Nitrogen6X，學習建立掛載點將主機裡的檔案路徑掛載進板子裡。結束以上動作後先進行簡單的helloworld的程式運行，再將NFS掛載的檔案路徑當作板子的rfs使用並boot Nitrogen6X。
+ 本次實驗用到了httpd，一種用於www伺服器上的軟體，經過改良後為Apache，我們必須安裝其至Nitrogen6X上，因此必須學習Web framework的觀念。 
   
 * **Questions about the topic or our lab**  
- Are there any other network file systems used on Unix?  
+ Why do we use httpd in this experiment? 
