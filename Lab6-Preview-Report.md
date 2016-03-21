@@ -8,15 +8,19 @@
 
  以下列出幾種build tools來做介紹：
 * BusyBox 
+
  BusyBox是一個遵循GPL協議、以自由軟體形式發行的應用程式，常為嵌入式系統使用。主要功能是提供了各種常用的指令來操作系統，並且將所有指令包成一個執行檔，因為各項指令經過改寫，編譯出來的執行檔大小會較一般 Linux 上使用的指令來得小，很適合在嵌入式系統這種資源有限的情況下使用。
 
-* Apache Ant
+* Apache Ant 
+
  Apache Ant，是將軟件編譯、測試、部署等步驟連結在一起後進行自動化的一個工具，大多用於JAVA環境中的軟件開發，由Apache軟件基金會所提供。一般情況下，XML檔案名為build.xml。
 
-* Buildroot 
+* Buildroot  
+
  Buildroot由community所開發，主要用於簡單系统或嵌入式系统的編譯，支持多種CPU的架構，例如x86、ARM等。
 
-* Yocto Project
+* Yocto Project 
+
  是一個用來協助建立Linux嵌入系統的專案，Yocto專案包含建立客製Linux發行版本的各種工具，可以讓對Linux嵌入系統不熟的人也可透過這個工具來建立自已的Linux發行版本。
  
 * **Related parts of our lab**  
