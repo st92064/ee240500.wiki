@@ -1,4 +1,4 @@
-# Lab 6 Preview Report 
+# Lab6 Preview Report 
 ### Topics
 * Root file system build tools (do not limited to Linux or Yocto) 
 
