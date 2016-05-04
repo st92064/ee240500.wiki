@@ -4,10 +4,10 @@
 
 ### Programming microcontroller board 
 * **Introduction**  
- 
+ microcontroller，是把各種輸入輸出，如記憶體，Processor等，集中在一塊積體電路晶片上的微型電腦。優點除了體積小，還常放入嵌入式裝置中，而儲存量方面就相對較小，效能也較低。
  
 * **Related parts of our lab**  
- 通常在build system時都會先將原始碼編譯，因此本實驗一開始也先執行取得原始碼的步驟，並呼叫bitbake開始安裝build system，可以用-g指令觀看目前的dependency tree。再來會取得Yocto-built的images，再加入一些套件看能否使用，比方用ssh登入板子等。 
+ 此次實驗首先取得原始碼，build system前將原始碼先行編譯，安裝build system後，可以加入一些套件，用ssh登入板子等。而我們也將使用按鈕，LED等。 
 
 * **Questions about the topic or our lab**  
  No question 
