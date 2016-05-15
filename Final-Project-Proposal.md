@@ -3,14 +3,14 @@
  自動追蹤光源，調整太陽能板的角度跟方向
 
 ### List of software or hardware components
- * **software**
- 1.Nitrogen6x
- 2.OpenCV
+ * **software** 
+ 1.Nitrogen6x 
+ 2.OpenCV 
 
- * **hardware**
- 1.Boe-Bot Robot
- 2.遮陽板，及其控制之機械結構
- 3.光敏電阻
+ * **hardware** 
+ 1.Boe-Bot Robot 
+ 2.遮陽板，及其控制之機械結構 
+ 3.光敏電阻 
  
 ### Schematic or flow diagram of your system
  * **Final**
