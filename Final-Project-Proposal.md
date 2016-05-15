@@ -4,8 +4,8 @@
 
 ### List of software or hardware components
  * **software** 
- 1.Nitrogen6x 
- 2.OpenCV 
+ 1. Nitrogen6x 
+ 2. OpenCV 
 
  * **hardware** 
  1.Boe-Bot Robot 
