@@ -7,10 +7,10 @@
  1. Nitrogen6x 
  2. OpenCV 
 
- * **hardware** 
- 1.Boe-Bot Robot 
- 2.遮陽板，及其控制之機械結構 
- 3.光敏電阻 
+ **hardware** 
+ 1. Boe-Bot Robot 
+ 2. 遮陽板，及其控制之機械結構 
+ 3. 光敏電阻 
  
 ### Schematic or flow diagram of your system
  * **Final**
