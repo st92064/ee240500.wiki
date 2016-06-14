@@ -15,6 +15,6 @@
 ### About my Final Project 
  直接修改Lab中的檔案，在裡面加上Javascript的指令，使網頁中自繪的長方體隨著三軸加速器旋轉而跟著旋轉。
 
- ![image](https://cloud.githubusercontent.com/assets/17410103/16043704/9685ba82-3273-11e6-91f1-3981f31c0a4e.png)
+![](https://cloud.githubusercontent.com/assets/17410103/16043704/9685ba82-3273-11e6-91f1-3981f31c0a4e.png)
 
 
