@@ -18,9 +18,10 @@
  首先做完Lab12的QT部分，利用QT，一整合圖形及C Code等語言功能的平台，結合網路上的顏色辨識Source Code來辨識顏色。在這次的Final Project裡，原本要做三種顏色的辨識，但不知為何調了各種顏色的參數後只要辨識到紅色，藍色也會跟著觸動辨識，因此後來DEMO時放棄紅色部分，原因可能為原本紅色的亮度飽和度等出現在相機上後就完全不同所導致。
 
 * **Code in QT**
- #include "mainWindow.h"
- #include <QApplication>
- #include "xbee.h"
+
+#include "mainWindow.h"
+#include <QApplication>
+#include "xbee.h"
 
  /*int main(int argc, char *argv[])
  {
@@ -35,9 +36,9 @@
 
 
 
- #include <iostream>
- #include "opencv2/highgui/highgui.hpp"
- #include "opencv2/imgproc/imgproc.hpp"
+#include <iostream>
+#include "opencv2/highgui/highgui.hpp"
+#include "opencv2/imgproc/imgproc.hpp"
 
  using namespace cv;
  using namespace std;
@@ -219,19 +220,19 @@
 }
 
 * **Code in SimpleIDE**
- #include "simpletools.h"
- #include "servo.h"
- #include "fdserial.h"
- #include "wavplayer.h"
- #include "servodiffdrive.h"
- #include "ping.h"                             // Include ping header
+#include "simpletools.h"
+#include "servo.h"
+#include "fdserial.h"
+#include "wavplayer.h"
+#include "servodiffdrive.h"
+#include "ping.h"                             // Include ping header
 
- #define PIN_SOUND       26 // pin for the speaker, default=26
- #define PIN_XBEE_RX      0
- #define PIN_XBEE_TX      1
- #define PIN_SERVO_LEFT  14
- #define PIN_SERVO_RIGHT 15
- #define PIN_SERVO_MID 16
+#define PIN_SOUND       26 // pin for the speaker, default=26
+#define PIN_XBEE_RX      0
+#define PIN_XBEE_TX      1
+#define PIN_SERVO_LEFT  14
+#define PIN_SERVO_RIGHT 15
+#define PIN_SERVO_MID 16
 
  volatile int ch;
  volatile int XeeChange=0;
