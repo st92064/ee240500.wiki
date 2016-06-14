@@ -9,7 +9,8 @@
 
  * **hardware**
 
- accelerometer
+ Accelerometer
+
  Nitrogen6x
 
 ### About my Final Project 
